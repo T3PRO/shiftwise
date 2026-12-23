@@ -33,6 +33,10 @@ Thu 11 Mar  Fay: off -> late (cook)
 
 A new plan from zero would be just as valid, but everybody would have to change their week.
 
+There are often several equally good rotas. So your output will not have the same names and days as this
+example, and `plan` can give another rota in the next run. That is why `replan` starts from the saved
+file and not from the input.
+
 ## When it is impossible
 
 "Infeasible" is the usual answer of a solver, and it does not help anybody. shiftwise looks for a set
