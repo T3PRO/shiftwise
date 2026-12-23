@@ -1,0 +1,21 @@
+# A fictional café with seven people.
+start: 2027-03-01
+weeks: 2
+
+rules:
+  rest_hours: 11
+  max_days_in_a_row: 5
+
+shifts:
+  - { name: early, start: "06:30", end: "14:30", pause_minutes: 30, needs: { cook: 1, service: 1 } }
+  - { name: late, start: "14:00", end: "22:00", pause_minutes: 30, needs: { cook: 1, service: 1 } }
+  - { name: brunch, start: "09:00", end: "15:00", days: [sat, sun], needs: { service: 1 } }
+
+people:
+  - { name: Ada, roles: [cook], hours: 37.5, max_hours: 40 }
+  - { name: Ben, roles: [cook, service], hours: 30, max_hours: 37.5, away: [tue] }
+  - { name: Cleo, roles: [cook], hours: 30, max_hours: 37.5, wishes_off: [sun] }
+  - { name: Dan, roles: [service], hours: 37.5, max_hours: 40, away: ["wed late"] }
+  - { name: Eli, roles: [service], hours: 22.5, max_hours: 30, wishes_off: ["fri late", "sat late"] }
+  - { name: Fay, roles: [service, cook], hours: 22.5, max_hours: 30, away: [2027-03-04, 2027-03-05] }
+  - { name: Gus, roles: [service], hours: 12, max_hours: 20, away: [mon, tue, wed, thu] }
